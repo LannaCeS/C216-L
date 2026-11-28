@@ -1,0 +1,9 @@
+# environment variables
+.env
+
+__pycache__/
+
+# Vitest
+node_modules/
+.vitest/
+vitest-cache/
